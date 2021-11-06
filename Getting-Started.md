@@ -11,7 +11,7 @@ Before you start challenges, you'll need the following:
 * Permission (You are free to attempt challenges and acquire technical knowledge).
 * Virtual Machine Required. 
 * Kali Linux Machine – Attacker Machine.
-* Windows 7 or Windows 10 – Victim Machine (Make sure your security solution is active for defence evasion).
+* Windows 7 or Windows 10 – Victim Machine (Make sure your security solution is active for defense evasion).
 
 ## Choose a capability
 We provide students and professionals with a skills roadmap to help them determine the best path for learning new skills and excelling at them. On our GitHub page, we keep track of all of our technical skills challenges.
