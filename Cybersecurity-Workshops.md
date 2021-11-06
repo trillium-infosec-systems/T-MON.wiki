@@ -1,6 +1,6 @@
 We are providing a platform for those individuals/students who want to refresh their abilities or want to learn skills from the ground up, in addition, we provide you with a platform where you can assess your ability level and offer new challenges on the T-MON platform.
 
-**Cybersecurity Workshops from Trillium Information Security Systems, powered by T-MON.**
+### **Introducing Cybersecurity Workshops from Trillium Information Security Systems, powered by T-MON.**
 
 ## [Contents](https://github.com/trillium-infosec-systems/T-MON/wiki/_new#contents)
 * [Contents](https://github.com/trillium-infosec-systems/T-MON/wiki/_new#contents)
