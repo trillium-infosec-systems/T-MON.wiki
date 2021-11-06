@@ -1,11 +1,11 @@
 A guide to submitting bug reports, best ideas, and new technical challenges.
 
-# Contents
+## [Contents](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#contents)
 
-* Submitting an issue
-* Open a pull request
-   * Edit or Add Challenges
-   * Make changes to the repository
+* [Submitting an issue](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#submitting-an-issue)
+* [Open a pull request](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#open-a-pull-request)
+   * [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
+   * [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
    * Claim your free “merchandise”
 * Modifying/Making New Challenges
    * Dependencies
@@ -14,7 +14,7 @@ A guide to submitting bug reports, best ideas, and new technical challenges.
    * Challenge Description
    * Challenge Names
 
-# Submitting an issue
+## [Submitting an issue](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#submitting-an-issue)
 We use GitHub issues to track the following:
 
 * Bug reports, including broken challenges
@@ -33,36 +33,36 @@ View the list of current issues [Issues](https://github.com/trillium-infosec-sys
 ![submitting an issue](https://user-images.githubusercontent.com/78997096/140516797-118bd0e8-64b4-4c9e-b09d-5f459f7f0b22.png)
 
 
-# Open a pull request
+## [Open a pull request](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#open-a-pull-request)
 
 Use pull requests to submit changes to the repository for review. All pull requests are reviewed by the project maintainers.
 
 Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. For more information on how to get started using Git on the command line, we have provided a walkthrough.
 
 
-# How to Edit or Add Challenges
+## [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
 
-Any user can edit and add challenges of our framework by following below steps:
+Any user can edit and add challenges to our framework by following below steps:
 
 1. Pull request us by selecting a specific competency, skill, or technique where you want to update our newly posted new challenge. We'll take a look at it and make a decision based on our findings.
 2. Use the T-MON Shell. See the T-MON Shell Help.
 3. Write a new test by hand. Use the T-MON Shell as a template.
 
-You can also make changes to existing challenges by editing the desired challenge in a given technique directory. For example, you can make changes to existing Defence Evasion challenge by editing predict/security assessment/OS Pentesting/defense evasion/modified file.
+You can also make changes to existing challenges by editing the desired challenge in a given technique directory. For example, you can make changes to the existing Defence Evasion challenge by editing predict/security assessment/OS Pentesting/defense evasion/modified file.
 
 
-# Make changes to repository
+## Make changes to the repository [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
 
 
 When you're ready to open a pull request, follow these steps:
 1.	Navigate to the (Predict, Prevent, Detect and Respond) directory of the t-mon repository.
 2.	Select the directory named after the MITRE ATT&CK® technique you want to contribute to. If no such directory exists, create one.
 3.	Make changes to the .cpp file in the technique directory.
-     * Add cpp file to the directory, if necessary.
-     * Create the release file from .cpp file and add generated binary to release folder.
+     * Add .cpp file to the directory, if necessary.
+     * Create the release file from the .cpp file and add generated binary to the release folder.
 4.	Commit your changes and open a pull request.
 
-# Claim your free “merchandise”
+## Claim your free “merchandise”
 
 Adhere to these guidelines when modifying/making new challenges.
 
