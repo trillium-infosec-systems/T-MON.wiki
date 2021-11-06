@@ -6,13 +6,13 @@ A guide to submitting bug reports, best ideas, and new technical challenges.
 * [Open a pull request](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#open-a-pull-request)
    * [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
    * [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
-   * Claim your free “merchandise”
-* Modifying/Making New Challenges
-   * Dependencies
-   * Directory Structure
-   * Input and Output
-   * Challenge Description
-   * Challenge Names
+   * [Claim your free "Merchandise"](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#claim-your-free-merchandise)
+* [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifying-new-challenges)
+   * [Dependencies](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#dependencies)
+   * [Directory Structure](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#directory-structure)
+   * [Input and Output](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#input-and-output)
+   * [Challenge description](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-description)
+   * [Challenge name](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-name)
 
 ## [Submitting an issue](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#submitting-an-issue)
 We use GitHub issues to track the following:
@@ -51,7 +51,7 @@ Any user can edit and add challenges to our framework by following below steps:
 You can also make changes to existing challenges by editing the desired challenge in a given technique directory. For example, you can make changes to the existing Defence Evasion challenge by editing predict/security assessment/OS Pentesting/defense evasion/modified file.
 
 
-## Make changes to the repository [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
+## [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
 
 
 When you're ready to open a pull request, follow these steps:
@@ -62,16 +62,20 @@ When you're ready to open a pull request, follow these steps:
      * Create the release file from the .cpp file and add generated binary to the release folder.
 4.	Commit your changes and open a pull request.
 
-## Claim your free “merchandise”
+## [Claim your free "Merchandise"](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#claim-your-free-merchandise)
+
+First-time contributors receive a free T-MON “t-shirt or any merchandise” when their pull request is merged. Email Akash Pervaiz at akash.pervaiz@infosecurity.com.pk to receive your prize.
+
+## [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifying-new-challenges)
 
 Adhere to these guidelines when modifying/making new challenges.
 
-## Dependencies:
+## [Dependencies](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#dependencies)
 
 * Provide the source code of any custom binaries.
 * If a dependency is built into an operating system by default, don't write any commands to check for or install it.
 
-## Directory Structure:
+## [Directory Structure](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#directory-structure)
 
 Each technique or sub technique directory contains the following:
 
@@ -80,17 +84,17 @@ Each technique or sub technique directory contains the following:
 * A Readme file for release file.
 * A Release File.
 
-## Input and Output
+## [Input and Output](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#input-and-output)
 
 * Use input arguments for items that the user might want to customize.
 * Include the technique number in any output file names.
 
-## Challenge Description
+## [Challenge description](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-description)
 
 * Include a description of what the tech challenge does and a description of the expected output.
 * Include links to web pages that describe the attack/challenge in detail, if possible.
 
-## Challenge Name
+## [Challenge name](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-name)
 
 * Include enough information in the challenge name to give the user a general idea of what the challenge does.
 
