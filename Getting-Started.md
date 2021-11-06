@@ -1,19 +1,19 @@
 Everything you need to attempt your challenge.
 
-# Contents
+## Contents
 * Contents
 * Prepare your environment
 * Choose a capability
 * Run your challenge
 
-# Prepare your environment
+## Prepare your environment
 Before you start challenges, you'll need the following:
 * Permission (You are free to attempt challenges and acquire technical knowledge).
 * Virtual Machine Required. 
 * Kali Linux Machine – Attacker Machine.
 * Windows 7 or Windows 10 – Victim Machine (Make sure your security solution is active for defence evasion).
 
-# Choose a capability
+## Choose a capability
 We provide students and professionals with a skills roadmap to help them determine the best path for learning new skills and excelling at them. On our GitHub page, we keep track of all of our technical skills challenges.
 To keep things organized, we divide them into 4 capabilities. Each capability contains its specific domain.
  
@@ -24,7 +24,7 @@ To keep things organized, we divide them into 4 capabilities. Each capability co
 
 Within the capacities for undertaking challenge, you'll find some of the techniques and sub techniques folders. We need aid from cybersecurity professionals to contribute to this community development project by creating challenges of the reference technique or sub technique, and we need some better ideas to make it more successful for some approaches whose challenges are not yet ready.
 
-# Run your challenge
+## Run your challenge
 
 There are 2 ways to run the challenge.
 * Step 1: 
