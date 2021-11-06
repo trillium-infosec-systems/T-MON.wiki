@@ -84,7 +84,7 @@ Each technique or sub technique directory contains the following:
 * A Readme file for release file.
 * A Release File.
 
-## [Input and Output](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#input-and-output)
+### [Input and Output](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#input-and-output)
 
 * Use input arguments for items that the user might want to customize.
 * Include the technique number in any output file names.
