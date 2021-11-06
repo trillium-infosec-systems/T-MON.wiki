@@ -7,7 +7,7 @@ A guide to submitting bug reports, best ideas, and new technical challenges.
    * [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
    * [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
    * [Claim your free "Merchandise"](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#claim-your-free-merchandise)
-* [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifying-new-challenges)
+* [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifyingmaking-new-challenges)
    * [Dependencies](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#dependencies)
    * [Directory Structure](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#directory-structure)
    * [Input and Output](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#input-and-output)
@@ -66,7 +66,7 @@ When you're ready to open a pull request, follow these steps:
 
 First-time contributors receive a free T-MON “t-shirt or any merchandise” when their pull request is merged. Email Akash Pervaiz at akash.pervaiz@infosecurity.com.pk to receive your prize.
 
-## [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifying-new-challenges)
+## [Modifying/Making new challenges](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#modifyingmaking-new-challenges)
 
 Adhere to these guidelines when modifying/making new challenges.
 
