@@ -40,7 +40,7 @@ Use pull requests to submit changes to the repository for review. All pull reque
 Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. For more information on how to get started using Git on the command line, we have provided a walkthrough.
 
 
-## [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
+### [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
 
 Any user can edit and add challenges to our framework by following below steps:
 
@@ -51,7 +51,7 @@ Any user can edit and add challenges to our framework by following below steps:
 You can also make changes to existing challenges by editing the desired challenge in a given technique directory. For example, you can make changes to the existing Defence Evasion challenge by editing predict/security assessment/OS Pentesting/defense evasion/modified file.
 
 
-## [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
+### [Make changes to the repository](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#make-changes-to-the-repository)
 
 
 When you're ready to open a pull request, follow these steps:
@@ -62,7 +62,7 @@ When you're ready to open a pull request, follow these steps:
      * Create the release file from the .cpp file and add generated binary to the release folder.
 4.	Commit your changes and open a pull request.
 
-## [Claim your free "Merchandise"](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#claim-your-free-merchandise)
+### [Claim your free "Merchandise"](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#claim-your-free-merchandise)
 
 First-time contributors receive a free T-MON “t-shirt or any merchandise” when their pull request is merged. Email Akash Pervaiz at akash.pervaiz@infosecurity.com.pk to receive your prize.
 
@@ -70,12 +70,12 @@ First-time contributors receive a free T-MON “t-shirt or any merchandise” wh
 
 Adhere to these guidelines when modifying/making new challenges.
 
-## [Dependencies](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#dependencies)
+### [Dependencies](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#dependencies)
 
 * Provide the source code of any custom binaries.
 * If a dependency is built into an operating system by default, don't write any commands to check for or install it.
 
-## [Directory Structure](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#directory-structure)
+### [Directory Structure](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#directory-structure)
 
 Each technique or sub technique directory contains the following:
 
@@ -89,12 +89,12 @@ Each technique or sub technique directory contains the following:
 * Use input arguments for items that the user might want to customize.
 * Include the technique number in any output file names.
 
-## [Challenge description](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-description)
+### [Challenge description](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-description)
 
 * Include a description of what the tech challenge does and a description of the expected output.
 * Include links to web pages that describe the attack/challenge in detail, if possible.
 
-## [Challenge name](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-name)
+### [Challenge name](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#challenge-name)
 
 * Include enough information in the challenge name to give the user a general idea of what the challenge does.
 
