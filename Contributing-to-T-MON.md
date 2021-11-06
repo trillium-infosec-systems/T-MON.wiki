@@ -5,7 +5,7 @@ A guide to submitting bug reports, best ideas, and new technical challenges.
 * Submitting an issue
 * Open a pull request
    * Edit or Add Challenges
-   * Make changes to repository
+   * Make changes to the repository
    * Claim your free “merchandise”
 * Modifying/Making New Challenges
    * Dependencies
