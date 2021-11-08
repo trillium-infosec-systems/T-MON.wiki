@@ -30,4 +30,4 @@
     * Push the changes out to your repository residing in GitHub on the web
 
     * The output from this command will tell you where to go on the web to submit the PR
-      git push origin <branch-name>
+      git push origin <branch-name> 
