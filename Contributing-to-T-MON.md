@@ -25,13 +25,11 @@ View the list of current issues [Issues](https://github.com/trillium-infosec-sys
 
     * Issues Here > GitHub issues
     * Submit it here
-         * Idea
-         * Submitting a new request
-         * Problem
-         * Website Change
-
-
-
+         * New Idea
+         * Problem Reporting
+         * Submitting a new challenge
+        
+![issue](https://user-images.githubusercontent.com/93259732/140743392-771df4d6-5022-4c49-ba95-1d4aeab8a32d.PNG)
 
 ## [Open a pull request](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#open-a-pull-request)
 
