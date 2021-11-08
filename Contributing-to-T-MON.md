@@ -37,7 +37,7 @@ View the list of current issues [Issues](https://github.com/trillium-infosec-sys
 
 Use pull requests to submit changes to the repository for review. All pull requests are reviewed by the project maintainers.
 
-Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. For more information on how to get started using Git on the command line, we have provided a walkthrough.
+Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. For more information on how to get started using Git on the command line, we have provided a [Walkthrough](https://github.com/trillium-infosec-systems/T-MON/wiki/Git-Command-Line).
 
 
 ### [How to edit or add challenge](https://github.com/trillium-infosec-systems/T-MON/wiki/Contributing-to-T-MON/_edit#how-to-edit-or-add-challenge)
