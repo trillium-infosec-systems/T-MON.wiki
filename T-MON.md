@@ -15,3 +15,19 @@
 **Nondiscriminatory predators** – Every attack is equally detrimental to your security. Adversaries don’t distinguish, neither should you.
 
 **Persistence** – Cybersecurity experts need to be persistent to predict, prevent, detect and respond to cybersecurity incidents in an effective and timely manner.
+
+
+## Philosophy
+
+Today, the biggest challenges for aspiring and existing cybersecurity professionals all across the world are:
+
+1) Identification of all the cybersecurity skills required specific to each role
+
+2) A roadmap for the development of these skills
+
+3) Non-existence of a mechanism to evaluate these skills
+
+**T-MON** is an open-source framework launched with an aim of developing a benchmark to guide cybersecurity aspirants and enthusiasts by providing them a clear pathway of the tactics and techniques they need to learn in order to jump start and take their career to the next level. Since, attack prediction, prevention, detection, and response are the core competencies of cybersecurity professionals. Through T-MON, we aim to develop these cybersecurity attack-focused capabilities and solve the global challenge of cybersecurity skill shortage through interactive and challenge-based skill development courses. We have aligned T-MON with other community-led projects such as [MITRE ATT&CK](https://attack.mitre.org/) Framework and [OWASP](https://owasp.org/) to provide a robust and pragmatic scheme of studies. We have kept the framework open source so that everyone can easily have access to this framework and contributors from all across the world can play their part in solving these global challenges. With an objective to collaborate, work together and aid mutual nurturing of cybersecurity professionals of the future and ultimately, reducing the cybersecurity skill shortage, we encourage all seasoned cybersecurity professionals to contribute and play their part for this cause and as a token of appreciation, we will be sending branded T-MON merchandise to every single contributor.
+
+Through **T-MON** we also aim to provide employers with a mechanism to evaluate the skills of their potential employees. Additionally, for existing employees, we can carry out a comprehensive maturity assessment and design specialized workshops to cost-effectively develop the skillset of their existing employees.
+
